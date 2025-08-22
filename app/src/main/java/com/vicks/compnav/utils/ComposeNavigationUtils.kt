@@ -7,6 +7,7 @@ import androidx.navigation.NavController
 import androidx.navigation.NavGraph
 import androidx.navigation.compose.composable
 import androidx.navigation.createGraph
+import com.vicks.compnav.screens.AutoCounterScreen
 import com.vicks.compnav.screens.CounterScreen
 import com.vicks.compnav.screens.ScreenOne
 import com.vicks.compnav.screens.ScreenThree
@@ -79,6 +80,11 @@ fun getMyNavGraph(
 
         composable("screen-counter") {
             CounterScreen(controller, modifier = Modifier.padding(paddingValues),counterViewModel)
+        }
+
+        composable("screen-auto-counter") {
+            AutoCounterScreen(
+                controller, modifier = Modifier.padding(paddingValues))
         }
     }
 }

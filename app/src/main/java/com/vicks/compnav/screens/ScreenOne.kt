@@ -104,6 +104,11 @@ fun ScreenOne(
             }) {
                 Text("Counter Screen")
             }
+            Button(onClick = {
+                navController.navigate("screen-auto-counter")
+            }) {
+                Text("Auto Counter Screen")
+            }
         }
     }
 }
